@@ -1,0 +1,52 @@
+{
+ "id": "w059",
+ "repo": "ganshinkei-makosendanki-cc-by-4.0",
+ "repository": "https://github.com/boku-kai/ganshinkei-makosendanki-cc-by-4.0",
+ "title": "顔真卿 麻姑仙壇記",
+ "writer": "顔真卿",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-k000003",
+   "title": "唐搨顏真卿麻姑仙壇記 卷 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000003_%E5%94%90%E6%90%A8%E9%A1%8F%E7%9C%9F%E5%8D%BF%E9%BA%BB%E5%A7%91%E4%BB%99%E5%A3%87%E8%A8%98_%E5%8D%B7.pdf",
+   "credit": "唐搨顏真卿麻姑仙壇記 卷。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故帖000003 唐搨顏真卿麻姑仙壇記 卷」から)",
+   "frames": [
+    {
+     "file": "books/npm-k000003/images/001.jpg",
+     "thumb": "books/npm-k000003/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 3055,
+     "height": 2291,
+     "rect": [
+      0,
+      425,
+      1454,
+      1320
+     ]
+    },
+    {
+     "file": "books/npm-k000003/images/002.jpg",
+     "thumb": "books/npm-k000003/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 3055,
+     "height": 2291,
+     "rect": [
+      1381,
+      431,
+      1674,
+      1317
+     ]
+    }
+   ]
+  }
+ ]
+}
